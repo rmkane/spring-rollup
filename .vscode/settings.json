@@ -1,0 +1,32 @@
+{
+  "java.import.maven.enabled": true,
+  "java.import.gradle.enabled": false,
+  "java.configuration.updateBuildConfiguration": "automatic",
+  "java.import.exclusions": [
+    "**/node_modules/**",
+    "**/.git/**",
+    "**/.next/**",
+    "**/acme-dashboard/**"
+  ],
+  "java.project.resourceFilters": [
+    "node_modules",
+    ".git",
+    ".next",
+    "acme-dashboard"
+  ],
+  "java.import.generatesMetadataFilesAtProjectRoot": false,
+  "maven.pomfile.preferRelativePath": true,
+  "eslint.workingDirectories": [
+    {
+      "directory": "acme-dashboard",
+      "changeProcessCWD": true
+    }
+  ],
+  "typescript.tsdk": "acme-dashboard/node_modules/typescript/lib",
+  "typescript.enablePromptUseWorkspaceTsdk": true,
+  "files.watcherExclude": {
+    "**/target/**": true,
+    "**/node_modules/**": true,
+    "**/.next/**": true
+  }
+}

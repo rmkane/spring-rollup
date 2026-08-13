@@ -1,0 +1,6 @@
+# Root-level leftovers from the Java language server when no pom.xml exists here
+/target/
+
+# OS
+.DS_Store
+Thumbs.db

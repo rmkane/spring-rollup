@@ -1,0 +1,20 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: acme-dashboard
+
+springdoc:
+  api-docs:
+    enabled: true
+
+logging:
+  level:
+    root: WARN
+    org.acme.dashboard: INFO
+    org.springdoc.core.events.SpringDocAppInitializer: ERROR
+    org.springframework.web: WARN
+    org.springframework.web.servlet: WARN
+    org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerMapping: WARN
+    org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter: WARN

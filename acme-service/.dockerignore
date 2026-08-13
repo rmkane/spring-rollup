@@ -1,0 +1,8 @@
+target/
+.idea/
+*.iml
+.git
+.gitignore
+.DS_Store
+README.md
+Makefile

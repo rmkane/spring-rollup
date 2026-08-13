@@ -1,0 +1,32 @@
+services:
+  acme-service:
+    build:
+      context: ./acme-service
+      target: development
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./acme-service:/app
+      - service-m2:/root/.m2
+
+  acme-dashboard:
+    build:
+      context: ./acme-dashboard
+      target: development
+    ports:
+      - "3000:3000"
+    environment:
+      DASHBOARD_API_URL: http://acme-service:8080
+      WATCHPACK_POLLING: "true"
+      CHOKIDAR_USEPOLLING: "true"
+    volumes:
+      - ./acme-dashboard:/app
+      - dashboard-node-modules:/app/node_modules
+      - dashboard-next:/app/.next
+    depends_on:
+      - acme-service
+
+volumes:
+  service-m2:
+  dashboard-node-modules:
+  dashboard-next:

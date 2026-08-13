@@ -1,0 +1,14 @@
+node_modules
+.next
+out
+.git
+.gitignore
+.DS_Store
+.env*
+*.tsbuildinfo
+.vercel
+coverage
+README.md
+Makefile
+AGENTS.md
+CLAUDE.md

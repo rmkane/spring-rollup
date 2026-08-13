@@ -1,0 +1,20 @@
+services:
+  acme-service:
+    build:
+      context: ./acme-service
+      target: production
+    ports:
+      - "8080:8080"
+    restart: unless-stopped
+
+  acme-dashboard:
+    build:
+      context: ./acme-dashboard
+      target: production
+      args:
+        DASHBOARD_API_URL: http://acme-service:8080
+    ports:
+      - "3000:3000"
+    depends_on:
+      - acme-service
+    restart: unless-stopped

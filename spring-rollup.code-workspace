@@ -1,0 +1,33 @@
+{
+  "folders": [
+    {
+      "name": "acme-service",
+      "path": "acme-service"
+    },
+    {
+      "name": "acme-dashboard",
+      "path": "acme-dashboard"
+    }
+  ],
+  "settings": {
+    "java.import.maven.enabled": true,
+    "java.import.gradle.enabled": false,
+    "java.configuration.updateBuildConfiguration": "automatic",
+    "java.import.generatesMetadataFilesAtProjectRoot": false,
+    "eslint.workingDirectories": [
+      {
+        "directory": ".",
+        "changeProcessCWD": true
+      }
+    ],
+    "typescript.tsdk": "node_modules/typescript/lib",
+    "typescript.enablePromptUseWorkspaceTsdk": true
+  },
+  "extensions": {
+    "recommendations": [
+      "vscjava.vscode-java-pack",
+      "vscjava.vscode-maven",
+      "dbaeumer.vscode-eslint"
+    ]
+  }
+}
